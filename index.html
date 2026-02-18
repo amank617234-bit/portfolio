@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website - Easy Tutorials</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c37099c878.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="Logo.jpg" alt="Logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Front-end Designer</p>
+                <h1>Hi, I'm <span>Aman kumar</span><br> from India</h1>
+            </div>
+
+        </div>
+    </div>
+    <!--------------About me-->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="robo2.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hello! I’m a passionate Frontend Developer who loves building modern, responsive, and
+                        user-friendly websites. I
+                        specialize in creating clean UI designs and converting ideas into real web experiences using the
+                        latest technologies.
+
+                        I have strong knowledge of:
+
+                        HTML, CSS, JavaScript
+
+                        React.js
+
+                        Bootstrap / Tailwind CSS
+
+                        Responsive Web Design
+
+                        I enjoy learning new tools, improving my skills, and developing projects that solve real-world
+                        problems. My goal is to
+                        grow as a developer and contribute to impactful web applications.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                            <li><span>Front-end</span><br>Designing Web/App interfaces</li>
+                            <li><span>Web Development</span><br>Web/App Development</li>
+                            <li><span>App Development</span><br>Building Android/IOS apps</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li><span>Fresher</span><br>Fresher</li>
+                            <li><span>internship</span><br>As a one month intern from codex pvt ltd.</li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>2022-26</span><br>Persuing B.tech from Sr institute Lucknow.</li>
+                            <li><span>2022</span><br>Intermediate School from Uttar pradesh Board.</li>
+                            <li><span>2020</span><br>High School from Uttar pradesh Board.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-------------services--------->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Web Design is the art of creating visually appealing and user-friendly websites. It focuses on
+                        designing the layout,
+                        structure, colors, typography, and overall look of a website to provide the best user
+                        experience.
+
+                        A good web design ensures that the website is:
+
+                        Responsive on all devices
+
+                        Easy to navigate
+
+                        Modern and attractive
+
+                        Fast and user-friendly
+
+                        As a Web Designer, I create clean and professional designs that help businesses and individuals
+                        build a strong online
+                        presence.
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Front-end Design</h2>
+                    <p>Frontend Design refers to the creation of the visual and interactive part of a website or web
+                        application. It focuses on
+                        how a website looks and how users interact with it.
+
+                        A well-designed frontend ensures:
+
+                        Attractive and modern UI
+
+                        Responsive design for all devices
+
+                        Smooth user experience
+
+                        Fast and interactive web pages
+
+                        Frontend Design is built using technologies like:
+
+                        HTML, CSS, JavaScript
+
+                        React.js
+
+                        Bootstrap / Tailwind CSS
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Design</h2>
+                    <p>App Design is the process of creating visually attractive and user-friendly mobile or web
+                        applications. It focuses on
+                        designing the layout, interface, and overall user experience to make the app simple, engaging,
+                        and easy to use.
+
+                        A good app design includes:
+
+                        Clean and modern UI
+
+                        Smooth navigation
+
+                        Responsive layouts
+
+                        User-centered experience
+
+                        Attractive colors and typography
+
+                        App Design plays an important role in making applications more interactive, functional, and
+                        enjoyable for users.
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---------portfolio--------------------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="111..jpg">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connects talented people arround the world.
+                            Download it from play store.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="222.jpg">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>The app connects talented people arround the world.
+                            Download it from play store.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="334.jpg">
+                    <div class="layer">
+                        <h3>Online shopping App</h3>
+                        <p>The app connects talented people arround the world.
+                            Download it from play store.
+                        </p>
+                        <a href="#"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!-------------------Contact----------------------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><a href="#"><i class="fa-solid fa-phone"></i></a>9170960335</p>
+                    <p><a href="#"><i class="fa-solid fa-at"></i></a>amank617234@gmail.com</p>
+                    <div class="Social-icons">
+                        <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-x"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="Aman-Kumar-FlowCV-Resume-20260115.pdf" download class="btn btn2">Download Cv</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="name" placeholder="Your name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">submit</button>
+                    </form>
+                </div>
+
+
+            </div>
+        </div>
+        <div class="copyright">
+            <p>copyright &copy; Aman. Made with <i class="fa-solid fa-heart"></i> by A.K </p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
